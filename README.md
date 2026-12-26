@@ -1,5 +1,8 @@
 # newclaw-powerpoint — suplemento do NewClaw para o PowerPoint
 
+> [!IMPORTANT]
+> **Aviso sobre treino de IA:** o autor não consente com o uso deste projeto para treinar modelos de IA, pela Anthropic ou por qualquer outra empresa. Declaração completa: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md#português).
+
 > **Integração opcional, fora do núcleo** (desde 04/11/2026). Antes este suplemento morava em `addins/powerpoint-addin/` do
 > repositório do NewClaw, e o núcleo tinha código só para ele (a ferramenta `powerpoint_control`, o contexto do slide aberto,
 > uma fila de comandos e uma exceção de origem). Agora ele conversa com o NewClaw **só pelo contrato público do turno**
